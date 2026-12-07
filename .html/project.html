@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorful Mini Weather Station</title>
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use a custom font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .slide {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            scroll-snap-align: start;
+        }
+        .container-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-radius: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 3rem;
+            max-width: 90%;
+            width: 800px;
+        }
+        /* Custom gradient backgrounds for each slide */
+        .bg-gradient-1 { background: linear-gradient(to bottom right, #e0c3fc 0%, #8ec5fc 100%); }
+        .bg-gradient-2 { background: linear-gradient(to top left, #a1c4fd 0%, #c2e9fb 100%); }
+        .bg-gradient-3 { background: linear-gradient(to right, #ff9a8b 0%, #ff6a81 100%); }
+        .bg-gradient-4 { background: linear-gradient(to top, #c79081 0%, #dfa579 100%); }
+        .bg-gradient-5 { background: linear-gradient(to bottom, #d4fc79 0%, #96e6a1 100%); }
+        .bg-gradient-6 { background: linear-gradient(to right, #ff7e5f 0%, #feb47b 100%); }
+        .bg-gradient-7 { background: linear-gradient(to right, #89f7fe 0%, #66a6ff 100%); }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+    <!-- Scroll container for slides -->
+    <div class="overflow-y-scroll snap-y snap-mandatory h-screen">
+
+        <!-- Slide 1: Title -->
+        <div class="slide bg-gradient-1 text-center p-8">
+            <div class="container-card">
+                <h1 class="text-6xl font-bold text-gray-800 leading-tight mb-4">Mini Weather Station</h1>
+                <p class="text-xl text-gray-600">A low-cost, portable device to measure real-time weather conditions.</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Key Features -->
+        <div class="slide bg-gradient-2 text-center p-8">
+            <div class="container-card text-left">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Key Features</h2>
+                <ul class="space-y-4 text-gray-700 text-lg">
+                    <li><strong class="text-blue-600">Real-time data:</strong> It continuously measures and updates data for immediate viewing.</li>
+                    <li><strong class="text-blue-600">Portability:</strong> Its small size and lightweight design make it easy to place anywhere you want to monitor.</li>
+                    <li><strong class="text-blue-600">Affordability:</strong> It uses readily available and inexpensive components.</li>
+                    <li><strong class="text-blue-600">Customization:</strong> You can add or change sensors to measure different variables.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 3: How It Works -->
+        <div class="slide bg-gradient-3 text-center p-8">
+            <div class="container-card text-left">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">How It Works</h2>
+                <ul class="space-y-4 text-gray-700 text-lg">
+                    <li><strong class="text-red-600">Sensors:</strong> The "eyes and ears" of the station. They collect data on various weather elements.</li>
+                    <li><strong class="text-red-600">Microcontroller:</strong> The "brain" of the station (like an ESP32). It reads and processes data.</li>
+                    <li><strong class="text-red-600">Display/Output:</strong> Shows the collected data to the user via a screen, web dashboard, or app.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 4: Why We're Building It -->
+        <div class="slide bg-gradient-4 text-center p-8">
+            <div class="container-card text-left">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Why We're Building It</h2>
+                <ul class="space-y-4 text-gray-700 text-lg">
+                    <li><strong class="text-yellow-600">Practicality:</strong> A great way to learn about electronics.</li>
+                    <li><strong class="text-yellow-600">Versatility:</strong> Useful for hiking, camping, or agriculture where internet access is limited.</li>
+                    <li><strong class="text-yellow-600">Educational:</strong> A hands-on project to understand environmental data collection.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 5: Main Components -->
+        <div class="slide bg-gradient-5 text-center p-8">
+            <div class="container-card text-left">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Main Components</h2>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-700 text-lg">
+                    <li>ESP32</li>
+                    <li>DHT11 or DHT22 Sensor (Temperature & Humidity)</li>
+                    <li>BMP280 Sensor (Barometric Pressure)</li>
+                    <li>Breadboard</li>
+                    <li>Jumper Wires</li>
+                    <li>Micro-USB Cable</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 6: Future Upgrades -->
+        <div class="slide bg-gradient-6 text-center p-8">
+            <div class="container-card text-left">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Future Upgrades</h2>
+                <ul class="space-y-4 text-gray-700 text-lg">
+                    <li><strong class="text-orange-600">Data Logging:</strong> Add an SD card module to save weather data.</li>
+                    <li><strong class="text-orange-600">Advanced Sensors:</strong> Incorporate a wind speed sensor and a rain gauge.</li>
+                    <li><strong class="text-orange-600">Power Optimization:</strong> Use a solar panel and rechargeable battery.</li>
+                    <li><strong class="text-orange-600">Internet Connectivity:</strong> Send data to a cloud service using the ESP32's built-in Wi-Fi.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 7: Possible Limitations -->
+        <div class="slide bg-gradient-7 text-center p-8">
+            <div class="container-card text-left">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Possible Limitations</h2>
+                <ul class="space-y-4 text-gray-700 text-lg">
+                    <li><strong class="text-purple-600">Limited Sensor Coverage:</strong> Measures only basic parameters.</li>
+                    <li><strong class="text-purple-600">Accuracy Constraints:</strong> Readings may not be as precise as professional stations.</li>
+                    <li><strong class="text-purple-600">Weather Durability:</strong> Components may not be waterproof or dustproof.</li>
+                    <li><strong class="text-purple-600">Connectivity Issues:</strong> Data transmission may fail with poor internet.</li>
+                    <li><strong class="text-purple-600">Limited Data Storage:</strong> Can only store a small amount of data.</li>
+                </ul>
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+p::first-line{
+    color:green
+}
+p::first-letter{
+    color:blue;
+    font-size:xx-large;
+}
+/*body::marker{
+    color: rgb(255, 0, 0);
+    font-size:97%;
+}*/
+
+::selection{
+    color:rgb(165, 42, 56);
+}
+p::after {
+    content:url(https://i.pinimg.com/736x/e3/67/e0/e367e034d796fa44a4c4be0b9af98f15.jpg);
+    width: 20px;
+    height:20px;
+    vertical-align: middle;
+}
+</style>
+<body>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>Ducimus veritatis nostrum minima earum cumque officiis quasi officia, corporis similique aut.</p>
+    <ol>
+        <li>apple</li>
+        <li>banana</li>
+        <li>mango</li>
+    </ol>
+    <ul>
+        <li>milk</li>
+        <li>bread</li>
+        <li>butter</li>
+    </ul>
+</body>
+</html>

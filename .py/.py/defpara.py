@@ -1,0 +1,33 @@
+def dispstudent(stno,sname,marks,course="PYTHON",dept="ECE"):
+    print("{}\t{}\t{}\t{}\t{}".format(stno,sname,marks,course,dept))
+#main program
+print("-"*60)
+print("Student information:")
+print("-"*60)
+print("stno\tName\tMarks\tCourse\tDepartment")
+print("-"*60)
+dispstudent(10,"Kiran",34.56)
+dispstudent(20,"Madhu",24.56)
+dispstudent(30,"Sree",84.56)
+dispstudent(40,"Lekha",94.56,"Java")
+dispstudent(50,"Rama",14.56)
+dispstudent(60,"Devi",64.56,"C","CSE")
+dispstudent(70,"Chaitra",74.56,"DS")
+print("-"*60)
+
+def dispstudent(stno,sname,marks,course="PYTHON",dept="ECE"):
+    print("{}\t{}\t{}\t{}\t{}".format(stno,sname,marks,course,dept))
+#main program
+print("-"*60)
+print("Student information:")
+print("-"*60)
+print("stno\tName\tMarks\tCourse\tDepartment")
+print("-"*60)
+dispstudent(10,"Kiran",34.56)
+dispstudent(20,"Madhu",24.56)
+dispstudent(30,"Sree",84.56)
+dispstudent(40,"Lekha",94.56,"Java")
+dispstudent(50,"Rama",14.56)
+dispstudent(60,"Devi",64.56,"C","CSE")
+dispstudent(70,"Chaitra",74.56,"DS")
+print("-"*60)

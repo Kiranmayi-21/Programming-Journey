@@ -1,0 +1,53 @@
+h2{
+    font-size:  50px;
+    color: chocolate;
+}
+
+.capsules span{
+    padding:0px 6px;
+    border: 1px solid rebeccapurple;
+    font-size: 15px;
+    border-radius: 1px;;
+}
+.content{
+    font-style:italic;
+}
+.button{
+    text-box: 100px solid purple;
+    text-align:center
+}
+
+.button button{
+    padding: 15px 20px;
+    border-radius: 5px;
+    background-color: crimson;
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.button button:hover{
+    background-color: aqua;
+    color:brown
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

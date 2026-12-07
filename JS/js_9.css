@@ -1,0 +1,22 @@
+.red{
+    color:red
+}
+
+.blue{
+    color:blue;
+}
+
+.div{
+    background-color:pink;
+    border: 2px solid black;
+}
+
+#btn{
+    background-color:blue;
+    color:white;
+}
+
+.heading{
+    color:purple;
+    text-decoration:underline;
+}

@@ -1,0 +1,28 @@
+h1{
+    text-decoration: underline;
+    color: red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p{
+    color:brown;
+    text-align: center;
+    line-height: 30px;
+}
+button{
+    background-color:white;
+    color: blueviolet;
+}
+h3{
+    text-align: center;
+    color: black;
+}
+a{
+    color: green;
+    text-decoration: none;
+}
+textarea {
+    color: black;
+}
+span{
+    text-decoration: underline;
+}

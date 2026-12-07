@@ -1,0 +1,17 @@
+h1{
+    text-align: center;
+    text-decoration:wavy underline;
+    letter-spacing: 5px;
+}
+h2{
+    text-align: left;
+    text-decoration:brown line-through;
+}
+p{
+    text-align: start;
+    font-weight: 500;
+    line-height: 2.5;
+}
+a{
+    text-decoration: none;
+}
